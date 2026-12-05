@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-05T06:24:35.364759+09:00",
-  "updated_date": "2026-12-05",
-  "updated_time_kst": "2026-12-05 06:24 KST",
+  "updated_at": "2026-12-06T06:11:02.844185+09:00",
+  "updated_date": "2026-12-06",
+  "updated_time_kst": "2026-12-06 06:11 KST",
   "total_score": 50,
   "stage": "greed",
   "components": {
     "fgi": {
-      "value": 46,
-      "score": 46,
+      "value": 47,
+      "score": 47,
       "source": "VIX + 추세 합성",
-      "display": "46 (추정)"
+      "display": "47 (추정)"
     },
     "vix": {
-      "value": 21.84000015258789,
-      "score": 57,
+      "value": 21.670000076293945,
+      "score": 58,
       "source": "Yahoo Finance ^VIX",
-      "display": "21.84"
+      "display": "21.67"
     },
     "per": {
       "value": 22.09,
