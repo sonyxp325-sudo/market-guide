@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-07T06:08:19.172407+09:00",
-  "updated_date": "2026-12-07",
-  "updated_time_kst": "2026-12-07 06:08 KST",
-  "total_score": 50,
-  "stage": "greed",
+  "updated_at": "2026-12-08T11:49:53.614535+09:00",
+  "updated_date": "2026-12-08",
+  "updated_time_kst": "2026-12-08 11:49 KST",
+  "total_score": 46,
+  "stage": "neutral",
   "components": {
     "fgi": {
-      "value": 47,
-      "score": 47,
+      "value": 42,
+      "score": 42,
       "source": "VIX + 추세 합성",
-      "display": "47 (추정)"
+      "display": "42 (추정)"
     },
     "vix": {
-      "value": 21.670000076293945,
-      "score": 58,
+      "value": 23.260000228881836,
+      "score": 51,
       "source": "Yahoo Finance ^VIX",
-      "display": "21.67"
+      "display": "23.26"
     },
     "per": {
-      "value": 22.09,
-      "score": 56,
+      "value": 21.88,
+      "score": 55,
       "source": "SPY",
-      "display": "22.1"
+      "display": "21.9"
     },
     "ma": {
-      "value": -0.95,
-      "score": 36,
+      "value": -1.99,
+      "score": 32,
       "source": "Yahoo Finance ^GSPC 200일선",
-      "display": "-0.9%",
+      "display": "-2.0%",
       "extra": {
-        "price": 7297.07,
-        "ma200": 7367.26
+        "price": 7222.54,
+        "ma200": 7368.83
       }
     }
   }
